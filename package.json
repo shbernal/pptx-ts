@@ -223,7 +223,7 @@
 		"oxlint-tsgolint": "7.0.2008",
 		"pptx-html": "0.3.1",
 		"publint": "^0.3.25",
-		"temml": "^0.14.0",
+		"temml": "^0.14.1",
 		"tsdown": "^0.23.10",
 		"typescript": "^7.0.2",
 		"typescript-6": "npm:typescript@6.0.3",
