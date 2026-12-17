@@ -217,7 +217,7 @@
 		"mathml2omml": "^0.5.0",
 		"mermaid": "^12.4.1",
 		"micromark": "^4.0.3",
-		"ooxml-validate": "^0.0.5",
+		"ooxml-validate": "^0.0.6",
 		"oxfmt": "^0.80.0",
 		"oxlint": "^1.95.0",
 		"oxlint-tsgolint": "7.0.2008",

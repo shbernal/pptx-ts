@@ -240,8 +240,8 @@ importers:
         specifier: ^4.0.3
         version: 4.0.3(supports-color@7.2.0)
       ooxml-validate:
-        specifier: ^0.0.5
-        version: 0.0.5
+        specifier: ^0.0.6
+        version: 0.0.6
       oxfmt:
         specifier: ^0.80.0
         version: 0.80.0
@@ -2575,8 +2575,8 @@ packages:
   oniguruma-to-es@4.3.6:
     resolution: {integrity: sha512-csuQ9x3Yr0cEIs/Zgx/OEt9iBw9vqIunAPQkx19R/fiMq2oGVTgcMqO/V3Ybqefr1TBvosI6jU539ksaBULJyA==}
 
-  ooxml-validate@0.0.5:
-    resolution: {integrity: sha512-Bfpp9ohfQy2nFp/plolqTmL68WsujEwe3tlNfhXkG1aOX3qKhTCda8trxOnOutoswX5Vv2G2gpkhJ0uuELwLsQ==}
+  ooxml-validate@0.0.6:
+    resolution: {integrity: sha512-smclt2kiPGBxtkCHqbp4TtZYGzVMC7+I2vacJnrbWgrN6US6YYE3h+4ogDYVKkUNn7wNpzgMNxRnWT42m3aBdQ==}
     engines: {node: '>=24'}
     hasBin: true
 
@@ -5079,7 +5079,7 @@ snapshots:
       regex: 6.1.0
       regex-recursion: 6.0.2
 
-  ooxml-validate@0.0.5: {}
+  ooxml-validate@0.0.6: {}
 
   opentype.js@2.0.0: {}
 
